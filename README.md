@@ -21,7 +21,7 @@ Reference used: [resident-evil-pc-decomp](https://github.com/ecruells/resident-e
 3. Import `SLUS_007.47` into Ghidra, run auto-analysis, then run `ApplyFunctionIndex.java`.
 4. Run `ExportDecompiledC.java` to get the readable C.
 
-Full instructions, stage-overlay workflow and troubleshooting: [Release/README.md](Release/README.md)
+Full instructions, stage-overlay workflow and troubleshooting: Release/archive README.md file.
 
 # FAQ
 
