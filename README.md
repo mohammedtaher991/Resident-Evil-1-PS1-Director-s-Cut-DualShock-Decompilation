@@ -1,30 +1,45 @@
 # Resident-Evil-1-PS1-Director-s-Cut-DualShock-Decompilation
-This decomp is a tool for make the functions on ghidra to be readable and so it can be used for modding.
+Ghidra scripts + readable decompiled C for **Resident Evil Director's Cut DualShock**
+(PS1 NTSC-U, `SLUS_007.47`), made for modders.
 
-This decomp is made for people who want to mod Reisdent Evil 1 Director's Cut DualShock from PS1 to understand of how it works and for make them.
+This decomp is made for people who want to mod Reisdent Evil 1 Director's Cut DualShock from PS1 to understand of how it works and to make them.
 
-ATTENTION: Not every functions litterally renamed to be readable, some of them lift as for the confident low, you can check it by yourself and I'll probably correct it.
+> **Note:** not every function is renamed — low-confidence ones are left as-is.
+> This decomp was produced with OpenCode (DeepSeek V4.1 Flash); corrections and contributions are welcome.
 
-NOTE: I made decomp with OpenCode with model DeepSeek Flash 4.1, not with Claude Opus 5.5 or Fable 5.2, so you're welcome to be a contributor to correct if there's anything wrong or missing.
+Reference used: [resident-evil-pc-decomp](https://github.com/ecruells/resident-evil-pc-decomp)
 
-I used this repo as a reference for this version of Resident Evil Director's Cut.
+## What's in the repo
+- `Release/` – Ghidra scripts (`*.java`), `re1_decomp.ini`, detailed README
+- `src/` – split decompiled C (game, marni engine, system, video)
+- `SLUS_007.47_v3.c` – single raw export
+- Index CSVs (`SLUS_007.47_function_index_enriched.csv`, `STAGE*_index.csv`, `*_starts.txt`) are in **Releases**, not in the repo.
 
-https://github.com/ecruells/resident-evil-pc-decomp
+## Quick start
+1. Download the latest **[Release](https://github.com/mohammedtaher991/Resident-Evil-1-PS1-Director-s-Cut-DualShock-Decompilation/releases)** zip and unzip it.
+2. Copy the `.java` files and `re1_decomp.ini` into `<ghidra>/ghidra_scripts`, edit paths in the ini.
+3. Import `SLUS_007.47` into Ghidra, run auto-analysis, then run `ApplyFunctionIndex.java`.
+4. Run `ExportDecompiledC.java` to get the readable C.
+
+Full instructions, stage-overlay workflow and troubleshooting: [Release/README.md](Release/README.md)
 
 # FAQ
 
 1. Will this decomp have recomp for PC?
 
-No I'm not interested on doing it, especially when the PC decomp does already exit.
+No. I'm not interested in doing it, especially when the PC decomp already exists.
 
-2. What's made this decomp for?
+2. What is this decomp for?
 
 I made this decomp for make the fuctions to be readable on ghidra you can directly mod the hardcoded file and you know what you're doing.
 
-3. Why did you picked Director's Cut DualShock specficly?
+3. Why did you pick Director's Cut DualShock specifically?
 
 Because I noticed that's most use for modders to pick, so I decided to.
 
 4. Will you do it same for normal Director's Cut and original version of PS1?
 
-Normal Director's Cut, no, for the origianl version of US I do plan for that later.
+Normal Director's Cut, no, for	the original US version I do plan for that later.
+
+## Credits
+Scripts and index by **Mohammed Taher**.
