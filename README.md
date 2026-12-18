@@ -2,7 +2,7 @@
 Ghidra scripts + readable decompiled C for **Resident Evil Director's Cut DualShock**
 (PS1 NTSC-U, `SLUS_007.47`), made for modders.
 
-This decomp is made for people who want to mod Reisdent Evil 1 Director's Cut DualShock from PS1 to understand of how it works and to make them.
+This decomp is made for people who want to mod Resident Evil 1 Director's Cut DualShock from PS1 to understand how it works and to make mods.
 
 > **Note:** not every function is renamed — low-confidence ones are left as-is.
 > This decomp was produced with OpenCode (DeepSeek V4.1 Flash); corrections and contributions are welcome.
