@@ -13,7 +13,7 @@ Reference used: [resident-evil-pc-decomp](https://github.com/ecruells/resident-e
 - `Release/` – Ghidra scripts (`*.java`), `re1_decomp.ini`, detailed README
 - `src/` – split decompiled C (game, marni engine, system, video)
 - `SLUS_007.47_v3.c` – single raw export
-- Index CSVs (`SLUS_007.47_function_index_enriched.csv`, `STAGE*_index.csv`, `*_starts.txt`) are in **Releases**, not in the repo.
+- Index CSVs (`SLUS_007.47_function_index_enriched.csv`, `STAGE*_index.csv`, `*_starts.txt`) are in **[Releases](https://github.com/mohammedtaher991/Resident-Evil-1-PS1-Director-s-Cut-DualShock-Decompilation/releases)**, not in the repo.
 
 ## Quick start
 1. Download the latest **[Release](https://github.com/mohammedtaher991/Resident-Evil-1-PS1-Director-s-Cut-DualShock-Decompilation/releases)** zip and unzip it.
@@ -21,7 +21,7 @@ Reference used: [resident-evil-pc-decomp](https://github.com/ecruells/resident-e
 3. Import `SLUS_007.47` into Ghidra, run auto-analysis, then run `ApplyFunctionIndex.java`.
 4. Run `ExportDecompiledC.java` to get the readable C.
 
-Full instructions, stage-overlay workflow and troubleshooting: Release/archive README.md file.
+Full instructions, stage-overlay workflow and troubleshooting: inside the [Release](https://github.com/mohammedtaher991/Resident-Evil-1-PS1-Director-s-Cut-DualShock-Decompilation/releases) zip (README.md).
 
 # FAQ
 
@@ -31,15 +31,15 @@ No. I'm not interested in doing it, especially when the PC decomp already exists
 
 2. What is this decomp for?
 
-I made this decomp for make the fuctions to be readable on ghidra you can directly mod the hardcoded file and you know what you're doing.
+I made this decomp to make the functions readable in Ghidra you can directly mod the hardcoded file and you know what you're doing.
 
 3. Why did you pick Director's Cut DualShock specifically?
 
-Because I noticed that's most use for modders to pick, so I decided to.
+Because I noticed that's the one most modders pick, so I decided to.
 
 4. Will you do it same for normal Director's Cut and original version of PS1?
 
-Normal Director's Cut, no, for	the original US version I do plan for that later.
+Normal Director's Cut, no, for the original US version I do plan for that later.
 
 ## Credits
 Scripts and index by **Mohammed Taher**.
