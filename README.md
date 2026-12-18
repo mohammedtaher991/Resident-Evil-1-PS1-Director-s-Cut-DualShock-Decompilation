@@ -6,6 +6,8 @@ This decomp is made for people who want to mod Resident Evil 1 Director's Cut Du
 
 > **Note:** not every function is renamed — low-confidence ones are left as-is.
 > This decomp was produced with OpenCode (DeepSeek V4.1 Flash); corrections and contributions are welcome.
+> I heared just now that Megan Grass already made a decomp for DualShock version just like this repo, but here's the link if you want to check.
+> [bio1-ds](https://github.com/MeganGrass/bio1-ds)
 
 Reference used: [resident-evil-pc-decomp](https://github.com/ecruells/resident-evil-pc-decomp)
 
